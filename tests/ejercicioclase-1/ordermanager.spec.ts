@@ -76,6 +76,7 @@ describe("Manager test", () => {
 
   test("test de actualizar una order no encontrada", () => {
 
+    
     expect(() => om1.updateOrderStatus(3, "confirmed")).toThrowError('Pedido con id 3 no encontrado'); // Suscribir observer inválido
     om1.updateOrderStatus(2, "confirmed"); // con el mismo estado no genera ninguna notificacion;
 
